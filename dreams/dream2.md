@@ -1,0 +1,5 @@
+Dream
+
+I was with a girl to meet her parents at a resort with restaurant. When we wanted to go to the room they sent us far away because we were not vip. We cam back and since there was no free table an old couple who spoke only Spanish let us sit and allowed us to have some of their desert. The waiter came and said to the guy that he cant pay until we are done. He got mad paid for us and I went to give him $80 for our food. The guy got inside a horse to show us how it's done, he was a cowboy, but the horse fell over while riding so he was stuck inside. 
+Then him and his daughter got in a horse, inside, together and started riding. 
+Then I got a letter while I was with a girl I just met that he was dying so he left her the farm and she was wondering if she shold leave it to me. I said yes and prepared to end my current business so I can go on the farm. I went to talk to him to make arrangements even though I just met her 
